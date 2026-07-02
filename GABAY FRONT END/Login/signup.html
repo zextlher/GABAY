@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+
+  <div class="card">
+    <h2>Sign Up</h2>
+    <p>Enter your account details below:</p>
+
+    <select name="role">
+      <option value="student">Student</option>
+      <option value="teacher">Teacher</option>
+      <option value="admin">Admin</option>
+    </select>
+
+    <div class="name-row">
+      <input type="text" name="lastname" placeholder="Last Name">
+      <input type="text" name="firstname" placeholder="First Name">
+    </div>
+
+    <input type="email" name="email" placeholder="Email">
+    <input type="text" name="username" placeholder="Username"> <br></br>
+    <input type="password" name="password" placeholder="Password">
+    <input type="password" name="confirm_password" placeholder="Re-type your password">
+
+    <br></br>
+
+    <label>
+      <input type="checkbox" name="tos"> I agree to the <a href="#">Terms of Service</a>
+    </label>
+
+    <label>
+      <input type="checkbox" name="privacy"> I agree to the <a href="#">Data Privacy Policy</a>
+    </label>
+
+    <br></br>
+
+    <div class="buttons">
+      <button type="button" onclick="history.back()">&#x2B05; Back</button>
+      <button type="submit">Sign Up &#x27A1;</button>
+    </div>
+  </div>
+
+</body>
+</html>

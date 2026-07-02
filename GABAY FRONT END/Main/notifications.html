@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notifications - GABAY</title>
+<link rel="stylesheet" href="notifications.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="navbar-left">
+      <img src="svalogo.png" alt="logo" class="logo">
+      <div class="navbar-title">
+        <h1>GABAY</h1>
+        <span>St. Vincent's Academy</span>
+      </div>
+    </div>
+    <div class="navbar-right">
+      <span class="notif-dot"></span>
+      <div class="avatar">JD</div>
+    </div>
+  </header>
+
+  <div class="layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <p class="sidebar-label">MAIN</p>
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="myconcerns.html">My Concerns</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="consultation.html">Consultation</a>
+      </nav>
+
+      <p class="sidebar-label">ACCOUNT</p>
+      <nav>
+        <a href="notifications.html" class="active">Notifications</a>
+        <a href="profile.html">Profile</a>
+        <a href="signout.html">Sign out</a>
+      </nav>
+    </aside>
+
+    <!-- Main content -->
+    <main class="content">
+
+      <div class="page-header">
+        <h2>Notifications</h2>
+        <a href="#" class="mark-read">Mark all as read</a>
+      </div>
+
+      <div class="notif-list">
+
+        <div class="notif-card unread">
+          <div class="notif-icon concern">C</div>
+          <div class="notif-body">
+            <h4>Your concern has a response</h4>
+            <p>Ms. Reyes replied to your "Academic stress" concern.</p>
+            <span class="notif-time">2 hours ago</span>
+          </div>
+          <span class="unread-dot"></span>
+        </div>
+
+        <div class="notif-card unread">
+          <div class="notif-icon appointment">A</div>
+          <div class="notif-body">
+            <h4>Upcoming appointment reminder</h4>
+            <p>Your appointment with Ms. Reyes is scheduled for June 10, 2:00 PM.</p>
+            <span class="notif-time">5 hours ago</span>
+          </div>
+          <span class="unread-dot"></span>
+        </div>
+
+        <div class="notif-card">
+          <div class="notif-icon consultation">S</div>
+          <div class="notif-body">
+            <h4>Consultation request accepted</h4>
+            <p>Mr. Santos accepted your consultation request.</p>
+            <span class="notif-time">1 day ago</span>
+          </div>
+        </div>
+
+        <div class="notif-card">
+          <div class="notif-icon concern">C</div>
+          <div class="notif-body">
+            <h4>Concern marked as resolved</h4>
+            <p>Your "Family problem" concern has been marked as resolved.</p>
+            <span class="notif-time">May 20, 2026</span>
+          </div>
+        </div>
+
+      </div>
+
+    </main>
+  </div>
+
+</body>
+</html>

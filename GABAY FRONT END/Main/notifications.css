@@ -1,0 +1,217 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  background-color: #f5f5f5;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #8b0000;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+
+.navbar-title h1 {
+  font-size: 18px;
+}
+
+.navbar-title span {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.notif-dot {
+  width: 10px;
+  height: 10px;
+  background-color: #ff4d4d;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.avatar {
+  background-color: #fddede;
+  color: #8b0000;
+  font-weight: bold;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Layout */
+.layout {
+  display: flex;
+  min-height: calc(100vh - 60px);
+}
+
+/* Sidebar */
+.sidebar {
+  background-color: #8b0000;
+  width: 220px;
+  padding: 20px 0;
+  color: #fff;
+}
+
+.sidebar-label {
+  font-size: 11px;
+  letter-spacing: 1px;
+  opacity: 0.7;
+  padding: 12px 20px 6px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar nav a {
+  color: #f2d9d9;
+  text-decoration: none;
+  padding: 10px 20px;
+  font-size: 14px;
+}
+
+.sidebar nav a:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.sidebar nav a.active {
+  background-color: #fff;
+  color: #8b0000;
+  font-weight: bold;
+  border-radius: 6px;
+  margin: 0 10px;
+  padding: 10px;
+}
+
+/* Main content */
+.content {
+  flex: 1;
+  padding: 24px 32px;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.page-header h2 {
+  color: #8b0000;
+}
+
+.mark-read {
+  font-size: 13px;
+  color: #8b0000;
+  text-decoration: none;
+}
+
+.mark-read:hover {
+  text-decoration: underline;
+}
+
+/* Notification list */
+.notif-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.notif-card {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  position: relative;
+}
+
+.notif-card.unread {
+  background-color: #fff8f8;
+  border-left: 3px solid #8b0000;
+}
+
+.notif-icon {
+  width: 36px;
+  height: 36px;
+  min-width: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 14px;
+  color: #fff;
+}
+
+.notif-icon.concern {
+  background-color: #8b0000;
+}
+
+.notif-icon.appointment {
+  background-color: #1e4faa;
+}
+
+.notif-icon.consultation {
+  background-color: #276e3f;
+}
+
+.notif-body {
+  flex: 1;
+}
+
+.notif-body h4 {
+  font-size: 14px;
+  color: #222;
+  margin-bottom: 4px;
+}
+
+.notif-body p {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.notif-time {
+  font-size: 12px;
+  color: #999;
+}
+
+.unread-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #ff4d4d;
+  border-radius: 50%;
+  margin-top: 4px;
+}

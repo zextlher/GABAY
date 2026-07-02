@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Consultation - GABAY</title>
+<link rel="stylesheet" href="consultation.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="navbar-left">
+      <img src="svalogo.png" alt="logo" class="logo">
+      <div class="navbar-title">
+        <h1>GABAY</h1>
+        <span>St. Vincent's Academy</span>
+      </div>
+    </div>
+    <div class="navbar-right">
+      <span class="notif-dot"></span>
+      <div class="avatar">JD</div>
+    </div>
+  </header>
+
+  <div class="layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <p class="sidebar-label">MAIN</p>
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="myconcerns.html">My Concerns</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="consultation.html" class="active">Consultation</a>
+      </nav>
+
+      <p class="sidebar-label">ACCOUNT</p>
+      <nav>
+        <a href="notifications.html">Notifications</a>
+        <a href="profile.html">Profile</a>
+        <a href="#">Sign out</a>
+      </nav>
+    </aside>
+
+    <!-- Main content -->
+    <main class="content">
+
+      <div class="page-header">
+        <h2>Consultation</h2>
+      </div>
+
+      <!-- Available counselors -->
+      <div class="section-header">
+        <h3>Available counselors</h3>
+      </div>
+
+      <div class="counselor-list">
+
+        <div class="counselor-card">
+          <div class="avatar-sm">MR</div>
+          <div class="counselor-body">
+            <h4>Ms. Reyes</h4>
+            <p>School Counselor &middot; Academic &amp; Family concerns</p>
+            <span class="status online">Online now</span>
+          </div>
+          <button class="btn-outline">Message</button>
+        </div>
+
+        <div class="counselor-card">
+          <div class="avatar-sm">MS</div>
+          <div class="counselor-body">
+            <h4>Mr. Santos</h4>
+            <p>Guidance Counselor &middot; Behavioral concerns</p>
+            <span class="status offline">Offline</span>
+          </div>
+          <button class="btn-outline">Message</button>
+        </div>
+
+      </div>
+
+      <!-- Consultation history -->
+      <div class="section-header">
+        <h3>Consultation history</h3>
+      </div>
+
+      <div class="consultation-list">
+
+        <div class="consultation-card">
+          <div class="avatar-sm">MR</div>
+          <div class="consultation-body">
+            <div class="consultation-top">
+              <h4>Session with Ms. Reyes</h4>
+              <span class="badge completed">Completed</span>
+            </div>
+            <p>Discussed coping strategies for academic stress and set a follow-up plan.</p>
+            <span class="consultation-date">May 28, 2026</span>
+          </div>
+        </div>
+
+        <div class="consultation-card">
+          <div class="avatar-sm">MS</div>
+          <div class="consultation-body">
+            <div class="consultation-top">
+              <h4>Session with Mr. Santos</h4>
+              <span class="badge completed">Completed</span>
+            </div>
+            <p>Initial intake session to discuss ongoing peer conflict at school.</p>
+            <span class="consultation-date">May 15, 2026</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Request consultation form -->
+      <div class="submit-card">
+        <h3>Request a consultation</h3>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Counselor</label>
+            <select>
+              <option>Ms. Reyes</option>
+              <option>Mr. Santos</option>
+              <option>No preference</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Consultation type</label>
+            <select>
+              <option>In-person</option>
+              <option>Online / Video call</option>
+              <option>Chat</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>What would you like to talk about?</label>
+          <textarea placeholder="Give a brief overview so your counselor can prepare."></textarea>
+        </div>
+
+        <div class="form-footer">
+          <button class="btn-primary">Send request</button>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+</body>
+</html>

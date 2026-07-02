@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Concerns - GABAY</title>
+<link rel="stylesheet" href="myconcerns.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="navbar-left">
+      <img src="svalogo.png" alt="logo" class="logo">
+      <div class="navbar-title">
+        <h1>GABAY</h1>
+        <span>St. Vincent's Academy</span>
+      </div>
+    </div>
+    <div class="navbar-right">
+      <span class="notif-dot"></span>
+      <div class="avatar">JD</div>
+    </div>
+  </header>
+
+  <div class="layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <p class="sidebar-label">MAIN</p>
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="myconcerns.html" class="active">My Concerns</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="consultation.html">Consultation</a>
+      </nav>
+
+      <p class="sidebar-label">ACCOUNT</p>
+      <nav>
+        <a href="notifications.html">Notifications</a>
+        <a href="profile.html">Profile</a>
+        <a href="#">Sign out</a>
+      </nav>
+    </aside>
+
+    <!-- Main content -->
+    <main class="content">
+
+      <div class="page-header">
+        <h2>My Concerns</h2>
+        <a href="dashboard.html#submit" class="btn-primary">Submit a concern</a>
+      </div>
+
+      <!-- Filters -->
+      <div class="filters">
+        <select>
+          <option value="">All types</option>
+          <option value="academic">Academic</option>
+          <option value="family">Family</option>
+          <option value="behavioral">Behavioral</option>
+          <option value="personal">Personal</option>
+        </select>
+
+        <select>
+          <option value="">All statuses</option>
+          <option value="pending">Pending</option>
+          <option value="in-progress">In Progress</option>
+          <option value="resolved">Resolved</option>
+        </select>
+      </div>
+
+      <!-- Concerns list -->
+      <div class="concerns-list">
+
+        <div class="concern-card">
+          <div class="avatar-sm">JD</div>
+          <div class="concern-body">
+            <div class="concern-top">
+              <h3>Academic stress</h3>
+              <span class="badge pending">Pending</span>
+            </div>
+            <p>I'm having a hard time keeping up with my subjects lately...</p>
+            <span class="concern-date">Submitted June 5, 2026</span>
+          </div>
+        </div>
+
+        <div class="concern-card">
+          <div class="avatar-sm">JD</div>
+          <div class="concern-body">
+            <div class="concern-top">
+              <h3>Family problem</h3>
+              <span class="badge resolved">Resolved</span>
+            </div>
+            <p>There are some issues at home that are affecting my focus in school...</p>
+            <span class="concern-date">Submitted May 20, 2026</span>
+          </div>
+        </div>
+
+        <div class="concern-card">
+          <div class="avatar-sm">JD</div>
+          <div class="concern-body">
+            <div class="concern-top">
+              <h3>Peer conflict</h3>
+              <span class="badge in-progress">In Progress</span>
+            </div>
+            <p>Having some issues with a group of classmates that's been bothering me...</p>
+            <span class="concern-date">Submitted May 10, 2026</span>
+          </div>
+        </div>
+
+      </div>
+
+    </main>
+  </div>
+
+</body>
+</html>

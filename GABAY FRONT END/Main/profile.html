@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile - GABAY</title>
+<link rel="stylesheet" href="profile.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="navbar-left">
+      <img src="svalogo.png" alt="logo" class="logo">
+      <div class="navbar-title">
+        <h1>GABAY</h1>
+        <span>St. Vincent's Academy</span>
+      </div>
+    </div>
+    <div class="navbar-right">
+      <span class="notif-dot"></span>
+      <div class="avatar">JD</div>
+    </div>
+  </header>
+
+  <div class="layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <p class="sidebar-label">MAIN</p>
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="myconcerns.html">My Concerns</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="consultation.html">Consultation</a>
+      </nav>
+
+      <p class="sidebar-label">ACCOUNT</p>
+      <nav>
+        <a href="notifications.html">Notifications</a>
+        <a href="profile.html" class="active">Profile</a>
+        <a href="signout.html">Sign out</a>
+      </nav>
+    </aside>
+
+    <!-- Main content -->
+    <main class="content">
+
+      <div class="page-header">
+        <h2>Profile</h2>
+      </div>
+
+      <!-- Profile summary -->
+      <div class="profile-card">
+        <div class="avatar-lg">JD</div>
+        <div class="profile-info">
+          <h3>Juan Dela Cruz</h3>
+          <p>Grade 10 - St. Michael</p>
+          <span class="profile-id">Student ID: 2026-00184</span>
+        </div>
+        <button class="btn-outline">Change photo</button>
+      </div>
+
+      <!-- Personal information -->
+      <div class="form-card">
+        <h3>Personal information</h3>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>First name</label>
+            <input type="text" value="Juan">
+          </div>
+          <div class="form-group">
+            <label>Last name</label>
+            <input type="text" value="Dela Cruz">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Grade level</label>
+            <select>
+              <option>Grade 9</option>
+              <option selected>Grade 10</option>
+              <option>Grade 11</option>
+              <option>Grade 12</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Section</label>
+            <input type="text" value="St. Michael">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Email address</label>
+          <input type="email" value="juan.delacruz@svacademy.edu.ph">
+        </div>
+
+        <div class="form-group">
+          <label>Contact number</label>
+          <input type="text" value="09XX XXX XXXX">
+        </div>
+
+        <div class="form-footer">
+          <button class="btn-primary">Save changes</button>
+        </div>
+      </div>
+
+      <!-- Change password -->
+      <div class="form-card">
+        <h3>Change password</h3>
+
+        <div class="form-group">
+          <label>Current password</label>
+          <input type="password" placeholder="Enter current password">
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>New password</label>
+            <input type="password" placeholder="Enter new password">
+          </div>
+          <div class="form-group">
+            <label>Confirm new password</label>
+            <input type="password" placeholder="Re-enter new password">
+          </div>
+        </div>
+
+        <div class="form-footer">
+          <button class="btn-primary">Update password</button>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GABAY - Sign In</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="navbar-brand">
+      <img src="svalogo.png" alt="logo" class="brand-icon">
+      <div class="brand-text">
+        <span class="brand-name">GABAY</span>
+        <span class="brand-sub">St. Vincent's Academy</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-wrapper">
+
+    <div class="left-panel">
+      <div class="left-content">
+        <h1>Student Guidance &amp; Concern Monitoring</h1>
+        <p class="left-desc">An AI-assisted web-based system for guidance and counseling services at St. Vincent's Academy.</p>
+        <ul class="feature-list">
+          <li>Submit concerns privately and securely</li>
+          <li>Book counseling appointments online</li>
+          <li>Join online consultation sessions</li>
+          <li>AI-assisted mental health support</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="right-panel">
+      <div class="form-box">
+
+        <div class="form-header">
+          <h2>Sign in to GABAY</h2>
+          <p>Use your school account credentials</p>
+        </div>
+
+        <div class="role-label">Sign in as</div>
+        <div class="role-toggle">
+          <button type="button" class="role-btn active" id="btn-student" onclick="selectRole('student')">Student</button>
+          <button type="button" class="role-btn" id="btn-counselor" onclick="selectRole('counselor')">Counselor</button>
+        </div>
+
+        <div class="field-group">
+          <label for="school-id">School ID / Email</label>
+          <input type="text" id="school-id" name="school_id" placeholder="e.g. 2024-00123@sva.edu.ph">
+        </div>
+
+        <div class="field-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Enter your password">
+        </div>
+
+        <button type="button" class="btn-signin">Sign in</button>
+
+        <p class="trouble-text">Having trouble? <a href="#">Contact your school administrator.</a></p>
+
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function selectRole(role) {
+      document.getElementById('btn-student').classList.remove('active');
+      document.getElementById('btn-counselor').classList.remove('active');
+      document.getElementById('btn-' + role).classList.add('active');
+    }
+  </script>
+
+</body>
+</html>

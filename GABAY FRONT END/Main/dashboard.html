@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard - GABAY</title>
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="navbar-left">
+      <img src="svalogo.png" alt="logo" class="logo">
+      <div class="navbar-title">
+        <h1>GABAY</h1>
+        <span>St. Vincent's Academy</span>
+      </div>
+    </div>
+    <div class="navbar-right">
+      <span class="notif-dot"></span>
+      <div class="avatar">JD</div>
+    </div>
+  </header>
+
+  <div class="layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <p class="sidebar-label">MAIN</p>
+      <nav>
+        <a href="dashboard.html" class="active">Dashboard</a>
+        <a href="myconcerns.html">My Concerns</a>
+        <a href="appointments.html">Appointments</a>
+        <a href="consultation.html">Consultation</a>
+      </nav>
+
+      <p class="sidebar-label">ACCOUNT</p>
+      <nav>
+        <a href="notifications.html">Notifications</a>
+        <a href="profile.html">Profile</a>
+        <a href="#">Sign out</a>
+      </nav>
+    </aside>
+
+    <!-- Main content -->
+    <main class="content">
+
+      <!-- Welcome banner -->
+      <div class="welcome-banner">
+        <h2>Welcome back, Juan!</h2>
+        <p>Here's what's happening with your account today.</p>
+      </div>
+
+      <!-- Stat cards -->
+      <div class="stat-cards">
+        <div class="stat-card">
+          <span class="stat-label">Concerns submitted</span>
+          <div class="stat-number">3</div>
+          <span class="stat-sub">1 pending response</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Appointments</span>
+          <div class="stat-number">1</div>
+          <span class="stat-sub">Next: June 10</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Notifications</span>
+          <div class="stat-number">2</div>
+          <span class="stat-sub">Unread messages</span>
+        </div>
+      </div>
+
+      <!-- Quick actions -->
+      <div class="quick-actions">
+        <div class="action-card">
+          <div class="action-title">Submit a concern</div>
+          <div class="action-sub">Share what's bothering you</div>
+        </div>
+        <div class="action-card">
+          <div class="action-title">Book appointment</div>
+          <div class="action-sub">Schedule a session</div>
+        </div>
+      </div>
+
+      <!-- Recent concerns -->
+      <div class="section-header">
+        <h3>My recent concerns</h3>
+        <a href="myconcerns.html">View all</a>
+      </div>
+
+      <div class="concerns-list">
+
+        <div class="concern-card">
+          <div class="avatar-sm">JD</div>
+          <div class="concern-body">
+            <div class="concern-top">
+              <h3>Academic stress</h3>
+              <span class="badge pending">Pending</span>
+            </div>
+            <p>I'm having a hard time keeping up with my subjects lately...</p>
+            <span class="concern-date">Submitted June 5, 2026</span>
+          </div>
+        </div>
+
+        <div class="concern-card">
+          <div class="avatar-sm">JD</div>
+          <div class="concern-body">
+            <div class="concern-top">
+              <h3>Family problem</h3>
+              <span class="badge resolved">Resolved</span>
+            </div>
+            <p>There are some issues at home that are affecting my focus in school...</p>
+            <span class="concern-date">Submitted May 20, 2026</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Submit a new concern -->
+      <div class="submit-card">
+        <h3>Submit a new concern</h3>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>Concern type</label>
+            <select>
+              <option>Academic</option>
+              <option>Family</option>
+              <option>Behavioral</option>
+              <option>Personal</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Severity level</label>
+            <select>
+              <option>Low</option>
+              <option>Medium</option>
+              <option>High</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>Describe your concern</label>
+          <textarea placeholder="Tell us what's bothering you. Your response is confidential."></textarea>
+        </div>
+
+        <div class="form-footer">
+          <button class="btn-primary">Submit concern</button>
+        </div>
+      </div>
+
+    </main>
+  </div>
+
+</body>
+</html>
